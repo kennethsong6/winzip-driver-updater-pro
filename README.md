@@ -62,3 +62,4 @@ Create a restore point before your first batch of updates, every time. It takes 
 Winzip Driver Updater Pro is a product of Corel Corporation. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Corel or Microsoft.
 
 <!-- m:8182b34d28 -->
+
